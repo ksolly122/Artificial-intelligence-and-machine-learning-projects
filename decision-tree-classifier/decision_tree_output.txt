@@ -1,0 +1,23 @@
+- Patrons?
+  Full:
+    - WaitEstimate?
+      Burger:
+        - Bar?
+          No:
+            - No
+          Yes:
+            - Yes
+      French:
+        - No
+      Italian:
+        - No
+      Thai:
+        - No
+  None:
+    - Alternate?
+      No:
+        - No
+      Yes:
+        - Yes
+  Some:
+    - Yes

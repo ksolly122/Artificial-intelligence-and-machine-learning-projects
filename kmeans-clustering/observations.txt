@@ -1,0 +1,501 @@
+Without K-means++ method:
+
+When k = 5.
+First run:
+
+Iteration 1 - WCSS: 477.06
+Iteration 2 - WCSS: 453.047
+Iteration 3 - WCSS: 413.529
+Iteration 4 - WCSS: 413.529
+Number of iterations: 4
+Final Centroid Positions:
+Centroid 1: (4.86, 3.616, 3.528) - Number of points assigned: 25
+Centroid 2: (16.5569, 1.35868, 3.79345) - Number of points assigned: 0
+Centroid 3: (10.48, 10.08, 10.62) - Number of points assigned: 5
+Centroid 4: (13.86, 13.8267, 14.0733) - Number of points assigned: 15
+Centroid 5: (17.68, 17.89, 17.97) - Number of points assigned: 10
+Point Assignments:
+Point (3, 3.5, 2.1) -> Centroid 1
+Point (4.1, 2.9, 3.4) -> Centroid 1
+Point (2.9, 3.1, 2.8) -> Centroid 1
+Point (3.2, 3.6, 2.3) -> Centroid 1
+Point (4, 2.5, 3.2) -> Centroid 1
+Point (10, 10.1, 10.2) -> Centroid 3
+Point (10.5, 9.5, 10.8) -> Centroid 3
+Point (11, 10.3, 11.2) -> Centroid 3
+Point (10.2, 10.6, 10.4) -> Centroid 3
+Point (10.7, 9.9, 10.5) -> Centroid 3
+Point (8, 1.5, 2) -> Centroid 1
+Point (7.8, 1.6, 2.1) -> Centroid 1
+Point (7.6, 1.7, 1.9) -> Centroid 1
+Point (7.9, 1.3, 2.2) -> Centroid 1
+Point (8.2, 1.8, 1.8) -> Centroid 1
+Point (15, 15.5, 14) -> Centroid 4
+Point (14.5, 15.2, 15.8) -> Centroid 4
+Point (15.3, 14.9, 15.5) -> Centroid 4
+Point (15.1, 15, 15.1) -> Centroid 4
+Point (14.8, 15.6, 14.7) -> Centroid 4
+Point (5, 5.1, 5.2) -> Centroid 1
+Point (5.3, 5, 5.4) -> Centroid 1
+Point (5.2, 5.4, 5.5) -> Centroid 1
+Point (5.1, 5.3, 5.1) -> Centroid 1
+Point (5.5, 5.2, 5.3) -> Centroid 1
+Point (12, 12.5, 12) -> Centroid 4
+Point (12.5, 12, 12.3) -> Centroid 4
+Point (12.2, 12.7, 12.4) -> Centroid 4
+Point (12.6, 12.1, 12.8) -> Centroid 4
+Point (12.1, 12.3, 12.2) -> Centroid 4
+Point (18, 19, 18.5) -> Centroid 5
+Point (17.5, 18.5, 19) -> Centroid 5
+Point (18.3, 19.2, 18.7) -> Centroid 5
+Point (17.9, 18, 18.4) -> Centroid 5
+Point (18.2, 19.1, 18.9) -> Centroid 5
+Point (6, 7, 6) -> Centroid 1
+Point (6.5, 6.8, 6.1) -> Centroid 1
+Point (6.2, 6, 6.5) -> Centroid 1
+Point (6.4, 7.2, 6.3) -> Centroid 1
+Point (6.1, 6.3, 6.6) -> Centroid 1
+Point (17, 16.5, 17.5) -> Centroid 5
+Point (17.2, 17, 17.1) -> Centroid 5
+Point (17.6, 17.3, 17.4) -> Centroid 5
+Point (17.8, 16.8, 17) -> Centroid 5
+Point (17.3, 17.5, 17.2) -> Centroid 5
+Point (1, 1, 1) -> Centroid 1
+Point (2, 1.5, 1.2) -> Centroid 1
+Point (1.5, 2, 1.4) -> Centroid 1
+Point (1.2, 1.8, 1.1) -> Centroid 1
+Point (1.8, 1.3, 1.7) -> Centroid 1
+Point (14, 13.5, 15) -> Centroid 4
+Point (14.3, 14.1, 14.9) -> Centroid 4
+Point (14.5, 13.8, 14.7) -> Centroid 4
+Point (14.6, 14.2, 15.2) -> Centroid 4
+Point (14.4, 14, 14.5) -> Centroid 4
+
+Second run:
+
+Iteration 1 - WCSS: 710.002
+Iteration 2 - WCSS: 629.574
+Iteration 3 - WCSS: 529.877
+Iteration 4 - WCSS: 529.877
+Number of iterations: 4
+Final Centroid Positions:
+Centroid 1: (11.38, 11.2, 11.48) - Number of points assigned: 10
+Centroid 2: (15.305, 6.54134, 13.3805) - Number of points assigned: 0
+Centroid 3: (16.165, 16.235, 16.455) - Number of points assigned: 20
+Centroid 4: (4.86, 3.616, 3.528) - Number of points assigned: 25
+Centroid 5: (8.78994, 19.9939, 1.52593) - Number of points assigned: 0
+Point Assignments:
+Point (3, 3.5, 2.1) -> Centroid 4
+Point (4.1, 2.9, 3.4) -> Centroid 4
+Point (2.9, 3.1, 2.8) -> Centroid 4
+Point (3.2, 3.6, 2.3) -> Centroid 4
+Point (4, 2.5, 3.2) -> Centroid 4
+Point (10, 10.1, 10.2) -> Centroid 1
+Point (10.5, 9.5, 10.8) -> Centroid 1
+Point (11, 10.3, 11.2) -> Centroid 1
+Point (10.2, 10.6, 10.4) -> Centroid 1
+Point (10.7, 9.9, 10.5) -> Centroid 1
+Point (8, 1.5, 2) -> Centroid 4
+Point (7.8, 1.6, 2.1) -> Centroid 4
+Point (7.6, 1.7, 1.9) -> Centroid 4
+Point (7.9, 1.3, 2.2) -> Centroid 4
+Point (8.2, 1.8, 1.8) -> Centroid 4
+Point (15, 15.5, 14) -> Centroid 3
+Point (14.5, 15.2, 15.8) -> Centroid 3
+Point (15.3, 14.9, 15.5) -> Centroid 3
+Point (15.1, 15, 15.1) -> Centroid 3
+Point (14.8, 15.6, 14.7) -> Centroid 3
+Point (5, 5.1, 5.2) -> Centroid 4
+Point (5.3, 5, 5.4) -> Centroid 4
+Point (5.2, 5.4, 5.5) -> Centroid 4
+Point (5.1, 5.3, 5.1) -> Centroid 4
+Point (5.5, 5.2, 5.3) -> Centroid 4
+Point (12, 12.5, 12) -> Centroid 1
+Point (12.5, 12, 12.3) -> Centroid 1
+Point (12.2, 12.7, 12.4) -> Centroid 1
+Point (12.6, 12.1, 12.8) -> Centroid 1
+Point (12.1, 12.3, 12.2) -> Centroid 1
+Point (18, 19, 18.5) -> Centroid 3
+Point (17.5, 18.5, 19) -> Centroid 3
+Point (18.3, 19.2, 18.7) -> Centroid 3
+Point (17.9, 18, 18.4) -> Centroid 3
+Point (18.2, 19.1, 18.9) -> Centroid 3
+Point (6, 7, 6) -> Centroid 4
+Point (6.5, 6.8, 6.1) -> Centroid 4
+Point (6.2, 6, 6.5) -> Centroid 4
+Point (6.4, 7.2, 6.3) -> Centroid 4
+Point (6.1, 6.3, 6.6) -> Centroid 4
+Point (17, 16.5, 17.5) -> Centroid 3
+Point (17.2, 17, 17.1) -> Centroid 3
+Point (17.6, 17.3, 17.4) -> Centroid 3
+Point (17.8, 16.8, 17) -> Centroid 3
+Point (17.3, 17.5, 17.2) -> Centroid 3
+Point (1, 1, 1) -> Centroid 4
+Point (2, 1.5, 1.2) -> Centroid 4
+Point (1.5, 2, 1.4) -> Centroid 4
+Point (1.2, 1.8, 1.1) -> Centroid 4
+Point (1.8, 1.3, 1.7) -> Centroid 4
+Point (14, 13.5, 15) -> Centroid 3
+Point (14.3, 14.1, 14.9) -> Centroid 3
+Point (14.5, 13.8, 14.7) -> Centroid 3
+Point (14.6, 14.2, 15.2) -> Centroid 3
+Point (14.4, 14, 14.5) -> Centroid 3
+
+When k = 7.
+
+Iteration 1 - WCSS: 825.054
+Iteration 2 - WCSS: 728.529
+Iteration 3 - WCSS: 714.503
+Iteration 4 - WCSS: 636.695
+Iteration 5 - WCSS: 613.308
+Iteration 6 - WCSS: 613.308
+Number of iterations: 6
+Final Centroid Positions:
+Centroid 1: (7.9, 1.58, 2) - Number of points assigned: 5
+Centroid 2: (7.31333, 7.31333, 7.40667) - Number of points assigned: 15
+Centroid 3: (2.47, 2.32, 2.02) - Number of points assigned: 10
+Centroid 4: (15.388, 15.452, 15.632) - Number of points assigned: 25
+Centroid 5: (5.41398, 12.8733, 2.37861) - Number of points assigned: 0
+Centroid 6: (0.821558, 6.79098, 8.45485) - Number of points assigned: 0
+Centroid 7: (4.35194, 5.19852, 13.4397) - Number of points assigned: 0
+Point Assignments:
+Point (3, 3.5, 2.1) -> Centroid 3
+Point (4.1, 2.9, 3.4) -> Centroid 3
+Point (2.9, 3.1, 2.8) -> Centroid 3
+Point (3.2, 3.6, 2.3) -> Centroid 3
+Point (4, 2.5, 3.2) -> Centroid 3
+Point (10, 10.1, 10.2) -> Centroid 2
+Point (10.5, 9.5, 10.8) -> Centroid 2
+Point (11, 10.3, 11.2) -> Centroid 2
+Point (10.2, 10.6, 10.4) -> Centroid 2
+Point (10.7, 9.9, 10.5) -> Centroid 2
+Point (8, 1.5, 2) -> Centroid 1
+Point (7.8, 1.6, 2.1) -> Centroid 1
+Point (7.6, 1.7, 1.9) -> Centroid 1
+Point (7.9, 1.3, 2.2) -> Centroid 1
+Point (8.2, 1.8, 1.8) -> Centroid 1
+Point (15, 15.5, 14) -> Centroid 4
+Point (14.5, 15.2, 15.8) -> Centroid 4
+Point (15.3, 14.9, 15.5) -> Centroid 4
+Point (15.1, 15, 15.1) -> Centroid 4
+Point (14.8, 15.6, 14.7) -> Centroid 4
+Point (5, 5.1, 5.2) -> Centroid 2
+Point (5.3, 5, 5.4) -> Centroid 2
+Point (5.2, 5.4, 5.5) -> Centroid 2
+Point (5.1, 5.3, 5.1) -> Centroid 2
+Point (5.5, 5.2, 5.3) -> Centroid 2
+Point (12, 12.5, 12) -> Centroid 4
+Point (12.5, 12, 12.3) -> Centroid 4
+Point (12.2, 12.7, 12.4) -> Centroid 4
+Point (12.6, 12.1, 12.8) -> Centroid 4
+Point (12.1, 12.3, 12.2) -> Centroid 4
+Point (18, 19, 18.5) -> Centroid 4
+Point (17.5, 18.5, 19) -> Centroid 4
+Point (18.3, 19.2, 18.7) -> Centroid 4
+Point (17.9, 18, 18.4) -> Centroid 4
+Point (18.2, 19.1, 18.9) -> Centroid 4
+Point (6, 7, 6) -> Centroid 2
+Point (6.5, 6.8, 6.1) -> Centroid 2
+Point (6.2, 6, 6.5) -> Centroid 2
+Point (6.4, 7.2, 6.3) -> Centroid 2
+Point (6.1, 6.3, 6.6) -> Centroid 2
+Point (17, 16.5, 17.5) -> Centroid 4
+Point (17.2, 17, 17.1) -> Centroid 4
+Point (17.6, 17.3, 17.4) -> Centroid 4
+Point (17.8, 16.8, 17) -> Centroid 4
+Point (17.3, 17.5, 17.2) -> Centroid 4
+Point (1, 1, 1) -> Centroid 3
+Point (2, 1.5, 1.2) -> Centroid 3
+Point (1.5, 2, 1.4) -> Centroid 3
+Point (1.2, 1.8, 1.1) -> Centroid 3
+Point (1.8, 1.3, 1.7) -> Centroid 3
+Point (14, 13.5, 15) -> Centroid 4
+Point (14.3, 14.1, 14.9) -> Centroid 4
+Point (14.5, 13.8, 14.7) -> Centroid 4
+Point (14.6, 14.2, 15.2) -> Centroid 4
+Point (14.4, 14, 14.5) -> Centroid 4
+
+
+With K-Means++ method:
+
+When k = 5.
+First run:
+
+Iteration 1 - WCSS: 253.685
+Iteration 2 - WCSS: 229.961
+Iteration 3 - WCSS: 225.485
+Iteration 4 - WCSS: 222.191
+Iteration 5 - WCSS: 222.191
+Number of iterations: 5
+Final Centroid Positions:
+Centroid 1: (11.38, 11.2, 11.48) - Number of points assigned: 10
+Centroid 2: (17.68, 17.89, 17.97) - Number of points assigned: 10
+Centroid 3: (6.45333, 4.48, 4.53333) - Number of points assigned: 15
+Centroid 4: (14.65, 14.58, 14.94) - Number of points assigned: 10
+Centroid 5: (2.47, 2.32, 2.02) - Number of points assigned: 10
+Point Assignments:
+Point (3, 3.5, 2.1) -> Centroid 5
+Point (4.1, 2.9, 3.4) -> Centroid 5
+Point (2.9, 3.1, 2.8) -> Centroid 5
+Point (3.2, 3.6, 2.3) -> Centroid 5
+Point (4, 2.5, 3.2) -> Centroid 5
+Point (10, 10.1, 10.2) -> Centroid 1
+Point (10.5, 9.5, 10.8) -> Centroid 1
+Point (11, 10.3, 11.2) -> Centroid 1
+Point (10.2, 10.6, 10.4) -> Centroid 1
+Point (10.7, 9.9, 10.5) -> Centroid 1
+Point (8, 1.5, 2) -> Centroid 3
+Point (7.8, 1.6, 2.1) -> Centroid 3
+Point (7.6, 1.7, 1.9) -> Centroid 3
+Point (7.9, 1.3, 2.2) -> Centroid 3
+Point (8.2, 1.8, 1.8) -> Centroid 3
+Point (15, 15.5, 14) -> Centroid 4
+Point (14.5, 15.2, 15.8) -> Centroid 4
+Point (15.3, 14.9, 15.5) -> Centroid 4
+Point (15.1, 15, 15.1) -> Centroid 4
+Point (14.8, 15.6, 14.7) -> Centroid 4
+Point (5, 5.1, 5.2) -> Centroid 3
+Point (5.3, 5, 5.4) -> Centroid 3
+Point (5.2, 5.4, 5.5) -> Centroid 3
+Point (5.1, 5.3, 5.1) -> Centroid 3
+Point (5.5, 5.2, 5.3) -> Centroid 3
+Point (12, 12.5, 12) -> Centroid 1
+Point (12.5, 12, 12.3) -> Centroid 1
+Point (12.2, 12.7, 12.4) -> Centroid 1
+Point (12.6, 12.1, 12.8) -> Centroid 1
+Point (12.1, 12.3, 12.2) -> Centroid 1
+Point (18, 19, 18.5) -> Centroid 2
+Point (17.5, 18.5, 19) -> Centroid 2
+Point (18.3, 19.2, 18.7) -> Centroid 2
+Point (17.9, 18, 18.4) -> Centroid 2
+Point (18.2, 19.1, 18.9) -> Centroid 2
+Point (6, 7, 6) -> Centroid 3
+Point (6.5, 6.8, 6.1) -> Centroid 3
+Point (6.2, 6, 6.5) -> Centroid 3
+Point (6.4, 7.2, 6.3) -> Centroid 3
+Point (6.1, 6.3, 6.6) -> Centroid 3
+Point (17, 16.5, 17.5) -> Centroid 2
+Point (17.2, 17, 17.1) -> Centroid 2
+Point (17.6, 17.3, 17.4) -> Centroid 2
+Point (17.8, 16.8, 17) -> Centroid 2
+Point (17.3, 17.5, 17.2) -> Centroid 2
+Point (1, 1, 1) -> Centroid 5
+Point (2, 1.5, 1.2) -> Centroid 5
+Point (1.5, 2, 1.4) -> Centroid 5
+Point (1.2, 1.8, 1.1) -> Centroid 5
+Point (1.8, 1.3, 1.7) -> Centroid 5
+Point (14, 13.5, 15) -> Centroid 4
+Point (14.3, 14.1, 14.9) -> Centroid 4
+Point (14.5, 13.8, 14.7) -> Centroid 4
+Point (14.6, 14.2, 15.2) -> Centroid 4
+Point (14.4, 14, 14.5) -> Centroid 4
+
+Second run:
+
+Iteration 1 - WCSS: 277.494
+Iteration 2 - WCSS: 252.432
+Iteration 3 - WCSS: 252.432
+Number of iterations: 3
+Final Centroid Positions:
+Centroid 1: (17.68, 17.89, 17.97) - Number of points assigned: 10
+Centroid 2: (6.45333, 4.48, 4.53333) - Number of points assigned: 15
+Centroid 3: (10.48, 10.08, 10.62) - Number of points assigned: 5
+Centroid 4: (2.47, 2.32, 2.02) - Number of points assigned: 10
+Centroid 5: (13.86, 13.8267, 14.0733) - Number of points assigned: 15
+Point Assignments:
+Point (3, 3.5, 2.1) -> Centroid 4
+Point (4.1, 2.9, 3.4) -> Centroid 4
+Point (2.9, 3.1, 2.8) -> Centroid 4
+Point (3.2, 3.6, 2.3) -> Centroid 4
+Point (4, 2.5, 3.2) -> Centroid 4
+Point (10, 10.1, 10.2) -> Centroid 3
+Point (10.5, 9.5, 10.8) -> Centroid 3
+Point (11, 10.3, 11.2) -> Centroid 3
+Point (10.2, 10.6, 10.4) -> Centroid 3
+Point (10.7, 9.9, 10.5) -> Centroid 3
+Point (8, 1.5, 2) -> Centroid 2
+Point (7.8, 1.6, 2.1) -> Centroid 2
+Point (7.6, 1.7, 1.9) -> Centroid 2
+Point (7.9, 1.3, 2.2) -> Centroid 2
+Point (8.2, 1.8, 1.8) -> Centroid 2
+Point (15, 15.5, 14) -> Centroid 5
+Point (14.5, 15.2, 15.8) -> Centroid 5
+Point (15.3, 14.9, 15.5) -> Centroid 5
+Point (15.1, 15, 15.1) -> Centroid 5
+Point (14.8, 15.6, 14.7) -> Centroid 5
+Point (5, 5.1, 5.2) -> Centroid 2
+Point (5.3, 5, 5.4) -> Centroid 2
+Point (5.2, 5.4, 5.5) -> Centroid 2
+Point (5.1, 5.3, 5.1) -> Centroid 2
+Point (5.5, 5.2, 5.3) -> Centroid 2
+Point (12, 12.5, 12) -> Centroid 5
+Point (12.5, 12, 12.3) -> Centroid 5
+Point (12.2, 12.7, 12.4) -> Centroid 5
+Point (12.6, 12.1, 12.8) -> Centroid 5
+Point (12.1, 12.3, 12.2) -> Centroid 5
+Point (18, 19, 18.5) -> Centroid 1
+Point (17.5, 18.5, 19) -> Centroid 1
+Point (18.3, 19.2, 18.7) -> Centroid 1
+Point (17.9, 18, 18.4) -> Centroid 1
+Point (18.2, 19.1, 18.9) -> Centroid 1
+Point (6, 7, 6) -> Centroid 2
+Point (6.5, 6.8, 6.1) -> Centroid 2
+Point (6.2, 6, 6.5) -> Centroid 2
+Point (6.4, 7.2, 6.3) -> Centroid 2
+Point (6.1, 6.3, 6.6) -> Centroid 2
+Point (17, 16.5, 17.5) -> Centroid 1
+Point (17.2, 17, 17.1) -> Centroid 1
+Point (17.6, 17.3, 17.4) -> Centroid 1
+Point (17.8, 16.8, 17) -> Centroid 1
+Point (17.3, 17.5, 17.2) -> Centroid 1
+Point (1, 1, 1) -> Centroid 4
+Point (2, 1.5, 1.2) -> Centroid 4
+Point (1.5, 2, 1.4) -> Centroid 4
+Point (1.2, 1.8, 1.1) -> Centroid 4
+Point (1.8, 1.3, 1.7) -> Centroid 4
+Point (14, 13.5, 15) -> Centroid 5
+Point (14.3, 14.1, 14.9) -> Centroid 5
+Point (14.5, 13.8, 14.7) -> Centroid 5
+Point (14.6, 14.2, 15.2) -> Centroid 5
+Point (14.4, 14, 14.5) -> Centroid 5
+
+When k = 7.
+
+Iteration 1 - WCSS: 98.4633
+Iteration 2 - WCSS: 94.4406
+Iteration 3 - WCSS: 90.5329
+Iteration 4 - WCSS: 67.246
+Iteration 5 - WCSS: 67.246
+Number of iterations: 5
+Final Centroid Positions:
+Centroid 1: (10.48, 10.08, 10.62) - Number of points assigned: 5
+Centroid 2: (17.68, 17.89, 17.97) - Number of points assigned: 10
+Centroid 3: (2.47, 2.32, 2.02) - Number of points assigned: 10
+Centroid 4: (14.65, 14.58, 14.94) - Number of points assigned: 10
+Centroid 5: (7.9, 1.58, 2) - Number of points assigned: 5
+Centroid 6: (5.73, 5.93, 5.8) - Number of points assigned: 10
+Centroid 7: (12.28, 12.32, 12.34) - Number of points assigned: 5
+Point Assignments:
+Point (3, 3.5, 2.1) -> Centroid 3
+Point (4.1, 2.9, 3.4) -> Centroid 3
+Point (2.9, 3.1, 2.8) -> Centroid 3
+Point (3.2, 3.6, 2.3) -> Centroid 3
+Point (4, 2.5, 3.2) -> Centroid 3
+Point (10, 10.1, 10.2) -> Centroid 1
+Point (10.5, 9.5, 10.8) -> Centroid 1
+Point (11, 10.3, 11.2) -> Centroid 1
+Point (10.2, 10.6, 10.4) -> Centroid 1
+Point (10.7, 9.9, 10.5) -> Centroid 1
+Point (8, 1.5, 2) -> Centroid 5
+Point (7.8, 1.6, 2.1) -> Centroid 5
+Point (7.6, 1.7, 1.9) -> Centroid 5
+Point (7.9, 1.3, 2.2) -> Centroid 5
+Point (8.2, 1.8, 1.8) -> Centroid 5
+Point (15, 15.5, 14) -> Centroid 4
+Point (14.5, 15.2, 15.8) -> Centroid 4
+Point (15.3, 14.9, 15.5) -> Centroid 4
+Point (15.1, 15, 15.1) -> Centroid 4
+Point (14.8, 15.6, 14.7) -> Centroid 4
+Point (5, 5.1, 5.2) -> Centroid 6
+Point (5.3, 5, 5.4) -> Centroid 6
+Point (5.2, 5.4, 5.5) -> Centroid 6
+Point (5.1, 5.3, 5.1) -> Centroid 6
+Point (5.5, 5.2, 5.3) -> Centroid 6
+Point (12, 12.5, 12) -> Centroid 7
+Point (12.5, 12, 12.3) -> Centroid 7
+Point (12.2, 12.7, 12.4) -> Centroid 7
+Point (12.6, 12.1, 12.8) -> Centroid 7
+Point (12.1, 12.3, 12.2) -> Centroid 7
+Point (18, 19, 18.5) -> Centroid 2
+Point (17.5, 18.5, 19) -> Centroid 2
+Point (18.3, 19.2, 18.7) -> Centroid 2
+Point (17.9, 18, 18.4) -> Centroid 2
+Point (18.2, 19.1, 18.9) -> Centroid 2
+Point (6, 7, 6) -> Centroid 6
+Point (6.5, 6.8, 6.1) -> Centroid 6
+Point (6.2, 6, 6.5) -> Centroid 6
+Point (6.4, 7.2, 6.3) -> Centroid 6
+Point (6.1, 6.3, 6.6) -> Centroid 6
+Point (17, 16.5, 17.5) -> Centroid 2
+Point (17.2, 17, 17.1) -> Centroid 2
+Point (17.6, 17.3, 17.4) -> Centroid 2
+Point (17.8, 16.8, 17) -> Centroid 2
+Point (17.3, 17.5, 17.2) -> Centroid 2
+Point (1, 1, 1) -> Centroid 3
+Point (2, 1.5, 1.2) -> Centroid 3
+Point (1.5, 2, 1.4) -> Centroid 3
+Point (1.2, 1.8, 1.1) -> Centroid 3
+Point (1.8, 1.3, 1.7) -> Centroid 3
+Point (14, 13.5, 15) -> Centroid 4
+Point (14.3, 14.1, 14.9) -> Centroid 4
+Point (14.5, 13.8, 14.7) -> Centroid 4
+Point (14.6, 14.2, 15.2) -> Centroid 4
+Point (14.4, 14, 14.5) -> Centroid 4
+
+Observations Without K-means++
+For k = 5
+
+Final Centroid Positions:
+
+Centroid 2: (16.5569, 1.35868, 3.79345) has 0 points assigned.
+Centroid 5: (17.68, 17.89, 17.97) also has 0 points assigned.
+
+Erratic Movement:
+
+The presence of centroids with zero assigned points indicates that they were not well-positioned to begin with. This can result from poor initialization, where centroids are initialized far from any data clusters, causing them to not attract any points during the assignment step.
+
+Convergence Behavior:
+
+The WCSS (Within-Cluster Sum of Squares) converges to 413.529 without further improvement after the fourth iteration. Since Centroid 2 and Centroid 5 are not contributing to reducing the WCSS, it raises questions about their initial placement and the algorithm's effectiveness in identifying clusters.
+
+Orphaned Centroids:
+
+The initial random placement of centroids likely resulted in orphaned centroids, meaning they are not near any data points. Their locations do not reflect the distribution of the dataset, which can hinder effective clustering.
+
+For k = 7
+
+Final Centroid Positions:
+
+Centroid 5: (5.41398, 12.8733, 2.37861) has 0 points assigned.
+Centroid 6: (0.821558, 6.79098, 8.45485) has 0 points assigned.
+Centroid 7: (4.35194, 5.19852, 13.4397) also has 0 points assigned.
+
+Erratic Movement:
+
+The issue of orphaned centroids persists even with a higher k value, indicating a pattern where additional centroids are not effectively positioned within the data distribution.
+
+Impact on Clustering:
+
+This results in wasted iterations, where the algorithm continues to run but does not improve the clustering solution due to the lack of influence from these unassigned centroids.
+
+
+
+Observations With K-means++
+For k = 5 and k = 7
+
+Centroid Movement:
+
+By using K-means++, the centroids are initialized in a more strategic manner, which helps ensure they are closer to the actual data points from the start. This improves the likelihood that all centroids will have at least some points assigned to them.
+
+Stability in Centroid Positions:
+
+The centroids move more predictably towards areas of higher point density, leading to better convergence of the algorithm.
+
+No Orphaned Centroids:
+
+K-means++ effectively eliminates orphaned centroids by selecting initial centroid positions that are far apart based on the existing data points. This ensures that all centroids have a chance to be close to at least one point in the dataset.
+
+
+
+
+Challenges and Reflections
+What Happens When No Points are Assigned to a Centroid:
+
+If a centroid has no points assigned during an iteration, its location may not update meaningfully in the next iteration. This can lead to potential instability in the overall clustering process, as these centroids remain in static positions, possibly influencing the cluster formation unfavorably.
+
+Addressing Unassigned Centroids:
+
+One approach to mitigate this is to implement a reinitialization step where, if a centroid remains unassigned over several iterations, it is repositioned to the mean of the nearest points or randomly selected from the dataset. This helps ensure that all centroids contribute to the clustering process.
+
+Conclusion
+Using K-means++ provides a clear advantage in ensuring effective clustering, reducing the chances of orphaned centroids, and resulting in more meaningful cluster assignments. Observing the behavior of centroids across different values of k highlights the significance of good initialization strategies in the K-means algorithm, ultimately affecting the quality of the clustering results.
